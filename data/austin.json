@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:06:49.227Z",
+  "generatedAt": "2026-12-19T01:06:48.244Z",
   "timezone": "America/Chicago",
   "metricLabel": "SRA",
   "week1Monday": "2026-10-05",
@@ -220,7 +220,7 @@
         "8": 1,
         "9": 1,
         "10": 7,
-        "11": 1,
+        "11": 2,
         "12": 0,
         "13": 0
       },
@@ -328,7 +328,7 @@
         {
           "name": "Vince Toarmina",
           "id": "506499",
-          "totalSRA": 0,
+          "totalSRA": 1,
           "weekly": {
             "1": 0,
             "2": 0,
@@ -340,7 +340,7 @@
             "8": 0,
             "9": 0,
             "10": 0,
-            "11": 0,
+            "11": 1,
             "12": 0,
             "13": 0
           }
@@ -366,7 +366,7 @@
           }
         }
       ],
-      "seasonTotal": 51
+      "seasonTotal": 52
     },
     {
       "name": "Inner Circle",
