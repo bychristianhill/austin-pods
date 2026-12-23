@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:06:49.084Z",
+  "generatedAt": "2026-12-23T01:06:49.370Z",
   "timezone": "America/Chicago",
   "metricLabel": "SRA",
   "week1Monday": "2026-10-05",
@@ -938,14 +938,14 @@
         "9": 0,
         "10": 0,
         "11": 3,
-        "12": 1,
+        "12": 2,
         "13": 0
       },
       "reps": [
         {
           "name": "Dakota LaBounty",
           "id": "0",
-          "totalSRA": 2,
+          "totalSRA": 3,
           "weekly": {
             "1": 0,
             "2": 0,
@@ -958,7 +958,7 @@
             "9": 0,
             "10": 0,
             "11": 1,
-            "12": 1,
+            "12": 2,
             "13": 0
           }
         },
@@ -1083,7 +1083,7 @@
           }
         }
       ],
-      "seasonTotal": 19
+      "seasonTotal": 20
     }
   ]
 }
